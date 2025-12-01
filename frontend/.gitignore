@@ -1,0 +1,55 @@
+# Ambientes virtuais
+venv/
+.env/
+
+# Cache e arquivos temporários
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Arquivos de IDEs
+.vscode/
+.idea/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+dist/
+build/
+.vite/
+.cache/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE configs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS junk
+*.swp
+*.bak
+
+# Testing
+coverage/
+*.lcov
+
+# Optional: Tailwind generated artifacts (se algum plugin criar)
+tailwind.config.js.backup
+postcss.config.js.backup

@@ -1,0 +1,108 @@
+# ==== BASE ====
+numpy
+pandas
+scipy
+tqdm
+python-dotenv
+loguru
+pydantic
+dataclasses-json
+
+# ==== MACHINE LEARNING / DEEP LEARNING ====
+scikit-learn
+xgboost
+lightgbm
+catboost
+tensorflow
+torch
+torchvision
+torchaudio
+keras
+mlflow
+joblib
+
+# ==== DATA ANALYSIS & VISUALIZATION ====
+matplotlib
+seaborn
+plotly
+dash
+streamlit
+altair
+bokeh
+missingno
+yellowbrick
+
+# ==== JUPYTER & NOTEBOOK TOOLS ====
+jupyter
+notebook
+jupyterlab
+ipykernel
+ipywidgets
+
+# ==== WEB / API DEVELOPMENT ====
+flask
+fastapi
+uvicorn
+requests
+jinja2
+python-multipart
+starlette
+gunicorn
+httpx
+
+# ==== DATABASES ====
+sqlalchemy
+pymysql
+psycopg2-binary
+sqlite-utils
+redis
+pymongo
+
+# ==== AUTOMATION / SCRAPING ====
+beautifulsoup4
+lxml
+selenium
+playwright
+requests-html
+schedule
+
+# ==== NLP (PROCESSAMENTO DE LINGUAGEM NATURAL) ====
+nltk
+spacy
+transformers
+sentencepiece
+gensim
+
+# ==== COMPUTER VISION ====
+opencv-python
+Pillow
+imageio
+scikit-image
+albumentations
+
+# ==== CLOUD / STORAGE ====
+boto3
+google-cloud-storage
+azure-storage-blob
+
+# ==== TESTES E QUALIDADE DE CÓDIGO ====
+pytest
+pytest-cov
+flake8
+black
+isort
+mypy
+
+# ==== UTILITÁRIOS ====
+rich
+click
+colorama
+pathlib
+typing-extensions
+
+# ==== SEGURANÇA / AUTENTICAÇÃO ====
+passlib
+cryptography
+pyjwt
+bcrypt
+
